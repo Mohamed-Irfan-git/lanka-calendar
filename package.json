@@ -1,6 +1,6 @@
 {
   "name": "@mohamed_irfan/lanka-calendar",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Sri Lankan holiday and calendar utility package with Poya days, public holidays, bank holidays, and business day calculations.",
   "type": "module",
   "main": "./src/index.js",
