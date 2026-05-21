@@ -1,3 +1,4 @@
+import { getAvailableYears } from "./src/core/holidays.js";
 import {
   getHolidays,
   getHolidaysByDate,
@@ -35,5 +36,6 @@ console.log(createCalendarMonth(2026, 5));
 
 console.log("Full 2025 calendar:");
 const year = createCalendarYear(2025);
+const getYears = getAvailableYears();
+console.log(getYears);
 
-console.log(year[4]); 

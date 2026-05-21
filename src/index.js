@@ -8,7 +8,8 @@ export {
   isMercantileHoliday,
   isPoyaDay,
   isWeekend,
-  isBusinessDay
+  isBusinessDay,
+  getAvailableYears
 } from "./core/holidays.js";
 
 export {
