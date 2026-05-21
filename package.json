@@ -1,13 +1,23 @@
 {
-  "name": "@irfanmt29/lanka-calendar",
+  "name": "@mohamed_irfan/lanka-calendar",
   "version": "1.0.0",
-  "description": "Sri Lanka holiday calendar engine and UI helpers",
+  "description": "Sri Lankan holiday and calendar utility package with Poya days, public holidays, bank holidays, and business day calculations.",
   "type": "module",
-  "main": "src/index.js",
-  "exports": {
-    ".": "./src/index.js"
-  },
-  "keywords": ["sri-lanka", "calendar", "holidays", "poya", "business-days"],
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "keywords": [
+    "sri-lanka",
+    "calendar",
+    "holidays",
+    "poya",
+    "business-days",
+    "npm",
+    "date"
+  ],
   "author": "Mohamed Irfan",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mohamed-Irfan-git/lanka-calendar.git"
+  }
 }
