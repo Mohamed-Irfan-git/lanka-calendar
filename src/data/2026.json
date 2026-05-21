@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Independence Day",
+    "date": "2026-02-04",
+    "type": "Public Holiday",
+    "category": "national",
+    "status": "confirmed"
+  },
+  {
+    "name": "Id-Ul-Fitr",
+    "date": "2026-03-21",
+    "type": "Public Holiday",
+    "category": "religious",
+    "religion": "Islam",
+    "status": "tentative",
+    "note": "Date may change based on moon sighting"
+  },
+  {
+    "name": "Vesak Full Moon Poya Day",
+    "date": "2026-05-01",
+    "type": "Poya Day",
+    "category": "religious",
+    "status": "confirmed"
+  }
+]

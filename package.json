@@ -1,0 +1,13 @@
+{
+  "name": "@irfanmt29/lanka-calendar",
+  "version": "1.0.0",
+  "description": "Sri Lanka holiday calendar engine and UI helpers",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "keywords": ["sri-lanka", "calendar", "holidays", "poya", "business-days"],
+  "author": "Mohamed Irfan",
+  "license": "MIT"
+}
