@@ -1,8 +1,12 @@
 import {
-  getHolidayInfo,
+  getHolidaysByDate,
   isHoliday,
   isWeekend,
-  isBusinessDay
+  isBusinessDay,
+  isPublicHoliday,
+  isBankHoliday,
+  isMercantileHoliday,
+  isPoyaDay
 } from "./holidays.js";
 
 function formatDate(year, month, day) {
@@ -17,6 +21,7 @@ export function createCalendarMonth(year, month) {
   for (let day = 1; day <= totalDays; day++) {
     const date = formatDate(year, month, day);
     const jsDate = new Date(date);
+    const holidays = getHolidaysByDate(date);
 
     days.push({
       date,
@@ -27,8 +32,13 @@ export function createCalendarMonth(year, month) {
       isToday: date === today,
       isWeekend: isWeekend(date),
       isHoliday: isHoliday(date),
+      isPublicHoliday: isPublicHoliday(date),
+      isBankHoliday: isBankHoliday(date),
+      isMercantileHoliday: isMercantileHoliday(date),
+      isPoyaDay: isPoyaDay(date),
       isBusinessDay: isBusinessDay(date),
-      holiday: getHolidayInfo(date)
+      holidays,
+      holiday: holidays[0] || null
     });
   }
 

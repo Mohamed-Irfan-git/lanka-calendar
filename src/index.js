@@ -1,7 +1,12 @@
 export {
   getHolidays,
+  getHolidaysByDate,
   getHolidayInfo,
   isHoliday,
+  isPublicHoliday,
+  isBankHoliday,
+  isMercantileHoliday,
+  isPoyaDay,
   isWeekend,
   isBusinessDay
 } from "./core/holidays.js";
