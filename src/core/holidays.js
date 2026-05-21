@@ -62,3 +62,6 @@ export function isWeekend(date) {
 export function isBusinessDay(date) {
   return !isWeekend(date) && !isPublicHoliday(date) && !isBankHoliday(date);
 }
+export function getAvailableYears() {
+  return Object.keys(holidayData).map(Number).sort((a, b) => a - b);
+}
