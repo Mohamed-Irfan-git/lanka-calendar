@@ -142,7 +142,16 @@ def fetch_cbsl_page(year):
     url = get_cbsl_url(year)
 
     try:
-        response = requests.get(url, timeout=20)
+        response = requests.get(
+            url,
+            timeout=20,
+            headers={
+                "User-Agent": (
+                    "Mozilla/5.0 (compatible; lanka-calendar-holiday-updater/1.0; "
+                    "+https://github.com/Mohamed-Irfan-git/lanka-calendar)"
+                )
+            },
+        )
 
         if response.status_code == 404:
             print(f"Skipped {year}: CBSL holiday page not available.")
@@ -157,17 +166,21 @@ def fetch_cbsl_page(year):
 
 def extract_date_parts(date_text):
     date_text = " ".join(date_text.split())
+    month_pattern = "|".join(MONTHS)
 
     match = re.search(
-        r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})",
+        rf"\b(?:(?P<month_first>{month_pattern})\s+(?P<day_first>\d{{1,2}})|"
+        rf"(?P<day_second>\d{{1,2}})\s+(?P<month_second>{month_pattern}))\b",
         date_text,
-        re.IGNORECASE
+        re.IGNORECASE,
     )
 
     if not match:
         return None, None
 
-    return match.group(1), match.group(2)
+    month_name = match.group("month_first") or match.group("month_second")
+    day = match.group("day_first") or match.group("day_second")
+    return month_name.title(), day
 
 def parse_cbsl_tables(soup, year, url):
     holidays = []
@@ -231,16 +244,21 @@ def parse_cbsl_tables(soup, year, url):
 def parse_cbsl_text_fallback(soup, year, url):
     text = soup.get_text("\n")
     holidays = []
+    month_pattern = "|".join(MONTHS)
 
     pattern = re.compile(
-        r"(January|February|March|April|May|June|July|August|September|October|November|December)"
-        r"\s+(\d{1,2}),?\s+\w+\s+(.+?)\s+"
-        r"(B\.?\s*P\.?\s*M?\.?|B\.?\s*P\.?|P\.?\s*M?\.?|B\.?|P\.?|M\.?)",
-        re.IGNORECASE
+        rf"\b(?:(?P<month_first>{month_pattern})\s+(?P<day_first>\d{{1,2}})|"
+        rf"(?P<day_second>\d{{1,2}})\s+(?P<month_second>{month_pattern}))"
+        rf",?\s+\w+\s+(?P<name>.+?)\s+"
+        rf"(?P<codes>B\.?\s*P\.?\s*M?\.?|B\.?\s*P\.?|P\.?\s*M?\.?|B\.?|P\.?|M\.?)\b",
+        re.IGNORECASE,
     )
 
     for match in pattern.finditer(text):
-        month_name, day, raw_name, codes = match.groups()
+        month_name = match.group("month_first") or match.group("month_second")
+        day = match.group("day_first") or match.group("day_second")
+        raw_name = match.group("name")
+        codes = match.group("codes")
 
         holiday = create_holiday_object(
             year=year,

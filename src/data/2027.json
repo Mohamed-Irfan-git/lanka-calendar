@@ -1,0 +1,810 @@
+[
+  {
+    "id": "2027-tamil-thai-pongal-day",
+    "name": "Tamil Thai Pongal Day",
+    "date": "2027-01-15",
+    "year": 2027,
+    "month": 1,
+    "day": 15,
+    "day_name": "Friday",
+    "type": [
+      "Bank",
+      "Public",
+      "Mercantile"
+    ],
+    "category": "religious",
+    "religion": "Hinduism",
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": true,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Tamil Thai Pongal Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-duruthu-full-moon-poya-day",
+    "name": "Duruthu Full Moon Poya Day",
+    "date": "2027-01-22",
+    "year": 2027,
+    "month": 1,
+    "day": 22,
+    "day_name": "Friday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Duruthu Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-independence-day",
+    "name": "Independence Day",
+    "date": "2027-02-04",
+    "year": 2027,
+    "month": 2,
+    "day": 4,
+    "day_name": "Thursday",
+    "type": [
+      "Bank",
+      "Public",
+      "Mercantile"
+    ],
+    "category": "national",
+    "religion": null,
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": true,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Independence Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-navam-full-moon-poya-day",
+    "name": "Navam Full Moon Poya Day",
+    "date": "2027-02-20",
+    "year": 2027,
+    "month": 2,
+    "day": 20,
+    "day_name": "Saturday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Navam Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-mahasivarathri-day",
+    "name": "Mahasivarathri Day",
+    "date": "2027-03-06",
+    "year": 2027,
+    "month": 3,
+    "day": 6,
+    "day_name": "Saturday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Hinduism",
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Mahasivarathri Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-eid-ul-fitr-ramazan-festival-day",
+    "name": "Eid-Ul-Fitr (Ramazan Festival Day)",
+    "date": "2027-03-10",
+    "year": 2027,
+    "month": 3,
+    "day": 10,
+    "day_name": "Wednesday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Islam",
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": true,
+    "names": {
+      "en": "Eid-Ul-Fitr (Ramazan Festival Day)",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-medin-full-moon-poya-day",
+    "name": "Medin Full Moon Poya Day",
+    "date": "2027-03-22",
+    "year": 2027,
+    "month": 3,
+    "day": 22,
+    "day_name": "Monday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Medin Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-good-friday",
+    "name": "Good Friday",
+    "date": "2027-03-26",
+    "year": 2027,
+    "month": 3,
+    "day": 26,
+    "day_name": "Friday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Christianity",
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Good Friday",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-day-prior-to-sinhala-tamil-new-year-day",
+    "name": "Day prior to Sinhala & Tamil New Year Day",
+    "date": "2027-04-13",
+    "year": 2027,
+    "month": 4,
+    "day": 13,
+    "day_name": "Tuesday",
+    "type": [
+      "Bank",
+      "Public",
+      "Mercantile"
+    ],
+    "category": "cultural",
+    "religion": null,
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": true,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Day prior to Sinhala & Tamil New Year Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-sinhala-tamil-new-year-day",
+    "name": "Sinhala & Tamil New Year Day",
+    "date": "2027-04-14",
+    "year": 2027,
+    "month": 4,
+    "day": 14,
+    "day_name": "Wednesday",
+    "type": [
+      "Bank",
+      "Public",
+      "Mercantile"
+    ],
+    "category": "cultural",
+    "religion": null,
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": true,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Sinhala & Tamil New Year Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-bak-full-moon-poya-day",
+    "name": "Bak Full Moon Poya Day",
+    "date": "2027-04-20",
+    "year": 2027,
+    "month": 4,
+    "day": 20,
+    "day_name": "Tuesday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Bak Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-may-day-international-workers-day",
+    "name": "May Day (International Workers’ Day)",
+    "date": "2027-05-01",
+    "year": 2027,
+    "month": 5,
+    "day": 1,
+    "day_name": "Saturday",
+    "type": [
+      "Bank",
+      "Public",
+      "Mercantile"
+    ],
+    "category": "international",
+    "religion": null,
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": true,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "May Day (International Workers’ Day)",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-eid-ul-allha-hadji-festival-day",
+    "name": "Eid-Ul-Allha (Hadji Festival Day)",
+    "date": "2027-05-17",
+    "year": 2027,
+    "month": 5,
+    "day": 17,
+    "day_name": "Monday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Islam",
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": true,
+    "names": {
+      "en": "Eid-Ul-Allha (Hadji Festival Day)",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-vesak-full-moon-poya-day",
+    "name": "Vesak Full Moon Poya Day",
+    "date": "2027-05-19",
+    "year": 2027,
+    "month": 5,
+    "day": 19,
+    "day_name": "Wednesday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Vesak Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-day-following-vesak-full-moon-poya-day",
+    "name": "Day following Vesak Full Moon Poya Day",
+    "date": "2027-05-20",
+    "year": 2027,
+    "month": 5,
+    "day": 20,
+    "day_name": "Thursday",
+    "type": [
+      "Bank",
+      "Public",
+      "Mercantile"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": true,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Day following Vesak Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-poson-full-moon-poya-day",
+    "name": "Poson Full Moon Poya Day",
+    "date": "2027-06-18",
+    "year": 2027,
+    "month": 6,
+    "day": 18,
+    "day_name": "Friday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Poson Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-esala-full-moon-poya-day",
+    "name": "Esala Full Moon Poya Day",
+    "date": "2027-07-18",
+    "year": 2027,
+    "month": 7,
+    "day": 18,
+    "day_name": "Sunday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Esala Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-milad-un-nabi-holy-prophet-s-birthday",
+    "name": "Milad-Un-Nabi (Holy Prophet's Birthday)",
+    "date": "2027-08-15",
+    "year": 2027,
+    "month": 8,
+    "day": 15,
+    "day_name": "Sunday",
+    "type": [
+      "Bank",
+      "Public",
+      "Mercantile"
+    ],
+    "category": "religious",
+    "religion": "Islam",
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": true,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": true,
+    "names": {
+      "en": "Milad-Un-Nabi (Holy Prophet's Birthday)",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-nikini-full-moon-poya-day",
+    "name": "Nikini Full Moon Poya Day",
+    "date": "2027-08-16",
+    "year": 2027,
+    "month": 8,
+    "day": 16,
+    "day_name": "Monday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Nikini Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-binara-full-moon-poya-day",
+    "name": "Binara Full Moon Poya Day",
+    "date": "2027-09-15",
+    "year": 2027,
+    "month": 9,
+    "day": 15,
+    "day_name": "Wednesday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Binara Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-vap-full-moon-poya-day",
+    "name": "Vap Full Moon Poya Day",
+    "date": "2027-10-15",
+    "year": 2027,
+    "month": 10,
+    "day": 15,
+    "day_name": "Friday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Vap Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-deepawali-festival-day",
+    "name": "Deepawali Festival Day",
+    "date": "2027-10-28",
+    "year": 2027,
+    "month": 10,
+    "day": 28,
+    "day_name": "Thursday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Hinduism",
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Deepawali Festival Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-ill-full-moon-poya-day",
+    "name": "Ill Full Moon Poya Day",
+    "date": "2027-11-13",
+    "year": 2027,
+    "month": 11,
+    "day": 13,
+    "day_name": "Saturday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Ill Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-unduwap-full-moon-poya-day",
+    "name": "Unduwap Full Moon Poya Day",
+    "date": "2027-12-13",
+    "year": 2027,
+    "month": 12,
+    "day": 13,
+    "day_name": "Monday",
+    "type": [
+      "Bank",
+      "Public"
+    ],
+    "category": "religious",
+    "religion": "Buddhism",
+    "is_poya": true,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": false,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Unduwap Full Moon Poya Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "2027-christmas-day",
+    "name": "Christmas Day",
+    "date": "2027-12-25",
+    "year": 2027,
+    "month": 12,
+    "day": 25,
+    "day_name": "Saturday",
+    "type": [
+      "Bank",
+      "Public",
+      "Mercantile"
+    ],
+    "category": "religious",
+    "religion": "Christianity",
+    "is_poya": false,
+    "is_public_holiday": true,
+    "is_bank_holiday": true,
+    "is_mercantile_holiday": true,
+    "status": "confirmed",
+    "is_tentative": false,
+    "may_change": false,
+    "names": {
+      "en": "Christmas Day",
+      "si": null,
+      "ta": null
+    },
+    "source": {
+      "name": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2027"
+    },
+    "last_updated": "2026-12-30"
+  }
+]

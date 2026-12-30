@@ -7,6 +7,7 @@ import holidays2023 from "./2023.json" with { type: "json" };
 import holidays2024 from "./2024.json" with { type: "json" };
 import holidays2025 from "./2025.json" with { type: "json" };
 import holidays2026 from "./2026.json" with { type: "json" };
+import holidays2027 from "./2027.json" with { type: "json" };
 
 const holidayData = {
   2019: holidays2019,
@@ -16,7 +17,8 @@ const holidayData = {
   2023: holidays2023,
   2024: holidays2024,
   2025: holidays2025,
-  2026: holidays2026
+  2026: holidays2026,
+  2027: holidays2027
 };
 
 export default holidayData;

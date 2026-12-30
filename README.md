@@ -261,9 +261,9 @@ Each day in a generated calendar is represented as:
 
 Holiday data is available for the following years:
 
-2019 · 2020 · 2021 · 2022 · 2023 · 2024 · 2025 · 2026
+2019 · 2020 · 2021 · 2022 · 2023 · 2024 · 2025 · 2026 · 2027
 
-Support for additional years will be added in future releases.
+The updater adds new years to the bundled data registry when CBSL publishes their holiday schedule.
 
 ---
 
