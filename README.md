@@ -273,6 +273,8 @@ Holiday data is derived from official Sri Lankan government publications and the
 
 **Primary source:** [https://www.cbsl.gov.lk](https://www.cbsl.gov.lk)
 
+The repository checks the current and following year's CBSL holiday pages monthly and can also be run with GitHub Actions' **Update Sri Lanka holiday data** workflow. Data changes are proposed as a pull request for review. To refresh locally, install the Python packages in `requirements.txt` and run `python scripts/generate_holidays.py` from the repository root.
+
 ---
 
 ## Notes
